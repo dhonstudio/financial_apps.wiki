@@ -11,14 +11,14 @@
 
 ### [POST] /User/Login
 
-#### Body (JSON)
+Body (JSON)
 
 | Parameter | Type |
 | ------------- | ------------- |
 | email | string(255) |
 | password | string(255) |
 
-#### Return (JSON with Wrapper)
+Return (JSON with Wrapper)
 
 | Parameter | Type |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@
 
 ### [GET] /User/GetById/{id}
 
-#### Return (JSON with Wrapper)
+Return (JSON with Wrapper)
 
 | Parameter | Type |
 | ------------- | ------------- |
